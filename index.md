@@ -1,6 +1,6 @@
 # Privacy Policy — Firm Foundation
 
-**Last updated: August 12, 2026**
+**Last updated: December 25, 2026**
 
 Firm Foundation is an iOS app that reads your heart rate from the Apple Health
 app and sends you a Bible verse when your heart rate rises. This policy
@@ -44,8 +44,8 @@ device. We never see it. Specifically, health data is:
 - **Never** shared with data brokers, analytics providers, or third parties
 - **Never** used for any purpose other than deciding when to show you a verse
 
-Firm Foundation only writes to your Health app if you explicitly ask it to; it
-does not add data to Health in normal use.
+Firm Foundation only reads from the Health app. It never adds, changes, or
+deletes anything there.
 
 You can withdraw access at any time in the Health app under Sharing → Apps.
 The app will stop reading your data immediately. Verse detection will stop
