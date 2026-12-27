@@ -1,12 +1,13 @@
 # Privacy Policy — Firm Foundation
 
-**Last updated: December 25, 2026**
+**Last updated: December 27, 2026**
 
 Firm Foundation is an iOS app that reads your heart rate from the Apple Health
 app and sends you a Bible verse when your heart rate rises. This policy
 explains what the app collects, what it does with it, and what it does not do.
 
-The short version: your health data stays on your iPhone. It is never uploaded
+The short version: your health data stays on your iPhone and, if you
+use the watch app, your Apple Watch. It is never uploaded
 to us or to anyone else.
 
 ---
@@ -32,17 +33,21 @@ Health app:
 - **Sleep analysis** — to work out when you are usually asleep, so the app can
   stay quiet during those hours
 
-**How this data is used.** All of it is read and processed on your device. The
+**How this data is used.** All of it is read and processed on your iPhone. The
 app compares your current heart rate against your own baseline to decide
-whether to send you a verse. Nothing more.
+whether to send you a verse. If you use the Apple Watch app, your resting heart
+rate also sets the speed of the Steady wrist taps. Nothing more.
 
-**What we do not do with it.** Your health data is never transmitted off your
-device. We never see it. Specifically, health data is:
+**What we do not do with it.** Your health data is never sent to us or
+to anyone else. We never see it. The only thing based on it that leaves your
+iPhone is the tap speed described under “Apple Watch” below, and it goes only to
+your own watch. Specifically, health data is:
 
 - **Never** sold, rented, or traded
 - **Never** used for advertising or marketing, by us or anyone else
 - **Never** shared with data brokers, analytics providers, or third parties
-- **Never** used for any purpose other than deciding when to show you a verse
+- **Never** used for any purpose other than deciding when to show you a verse and
+  setting the speed of the Steady wrist taps
 
 Firm Foundation only reads from the Health app. It never adds, changes, or
 deletes anything there.
@@ -52,6 +57,21 @@ The app will stop reading your data immediately. Verse detection will stop
 working, since it has nothing to work from.
 
 ---
+
+## Apple Watch
+
+The Apple Watch app is optional. It does not read your heart rate or anything
+else from the Health app. Your iPhone sends it four things:
+
+- Whether you have a subscription
+- The date your subscription is paid until
+- The speed for the Steady wrist taps, worked out on your iPhone from your
+  resting heart rate. The resting heart rate itself is not sent.
+- The last verse you were sent
+
+These go only from your iPhone to your own watch, using Apple's built-in
+connection between the two. They are never sent to us. The watch app also checks
+your subscription with Apple.
 
 ## Information stored on your device
 
@@ -64,7 +84,8 @@ The following is saved locally on your iPhone and is not uploaded anywhere:
 - Which verses seem to help you most, used to choose better verses over time
 - Any background photo you add from your photo library
 
-All of this is deleted when you delete the app.
+All of this is deleted when you delete the app. If you use the watch app, your
+watch also keeps the last update your iPhone sent it.
 
 ---
 
@@ -106,8 +127,8 @@ Settings app on your iPhone, tap your name, then Subscriptions.
 ## Notifications
 
 Verse notifications are created on your device by the app itself. They are not
-push notifications sent from a server, and their content never leaves your
-phone.
+push notifications sent from a server, and their content is never
+sent to us. If you wear an Apple Watch, your iPhone may show them there too.
 
 ---
 
